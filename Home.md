@@ -19,4 +19,41 @@
 11 | Do you want   any additional features? | It should have LCD display|Function
 12 |Would you like to   have multi language instruction option?|Yes|Function
 
+## 1.2 BASIC SURVEY AND REQUIREMENTS
+Sl.No.|Observations from surveys|Requirements|
+------|-------------------------|------------|
+1.|Weight of trolley|It should be easy to move|
+2.|No of operations|The scanner should work fine for atleast 10-15 attempts|
+3.|Cost|It should built within 3500Rs. budget|
+4.|No of scan per minute|The RFID reader should read at least 4-5 units per minute| 
+5.|Materials to be used|RFID reader,IR sensor,Arduino,LCD display,trolley,DC source|
+
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
+step 1:Prepare a list of design objectives
+
+Sl.No.|Objectives|
+------|----------|
+1.|Machine should be semi-automatic|
+2.|Trolley should be portable|
+3.|Trolley should be user-friendly|
+4.|Avoid long queue at billing counter|
+
+## PROBLEM DEFINATION VERSION 1.1:-
+Design a semi-automatic smart trolley having automatic billing system which will help to avoid long queue at billing counter.It should be portable and user-friendly.
+## 1.4 IDENTIFY CONSTRAINTS
+Step1:Prepare a list of design constraints
+Sl.No.|Constraints|
+------|-----------|
+1.|The weight of smart trolley should be less than 5kg.
+2.|Dimensions 5 cubic ft
+3.|It should scan at least 4-5 units per minute.
+4.|One product scan at a time.
+5.|It should sustain at least 10-15 kg weight.
+6.|The handle should be made up of plastic.
+7.|The system should work on DC supply only.
+8.|Cost of the system should be less than 3500Rs.
+
+
+
+
 
