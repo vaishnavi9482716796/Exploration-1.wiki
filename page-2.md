@@ -33,6 +33,11 @@ Sl.No.|Function|Mean 1|Mean2|Mean 3|Mean 4
 4|Scan the product|![ee41](https://user-images.githubusercontent.com/131332002/235990918-3e604206-268e-40b1-abf4-f03ac79b02a5.jpeg) RFID reader|![ee42](https://user-images.githubusercontent.com/131332002/235991022-50f57a7b-0cad-46e7-a5a4-37295f705eb3.jpeg) Barcode scanner|![ee43](https://user-images.githubusercontent.com/131332002/235991367-d14ac16b-f168-4141-85fa-e151356d3514.jpeg) QR code scanner|![ee44](https://user-images.githubusercontent.com/131332002/235991591-724d4334-b9d2-4d93-b162-e5e9d5bf2cee.jpeg)Serial No. scanner 
 5|Indication|![ee51](https://user-images.githubusercontent.com/131332002/235994069-0e38b7e1-88bb-4576-803e-9283898eb6df.jpeg) LCD display|![ee52](https://user-images.githubusercontent.com/131332002/235994323-50799048-7ab7-41c1-80eb-41947ec9c7fb.jpeg) LED|![ee53](https://user-images.githubusercontent.com/131332002/235994443-1d4b6d11-77ae-4a8e-94e0-3026d1605c92.jpeg) Buzzer|![ee54](https://user-images.githubusercontent.com/131332002/235994649-e851af5e-f736-47d5-a022-fdc168cac2c4.jpeg) Flashing alarm
 6|Transaction mode|![ee61](https://user-images.githubusercontent.com/131332002/235997909-07069c70-2098-4fd8-abce-032a64949c0e.jpeg) Cash|![ee62](https://user-images.githubusercontent.com/131332002/235998121-1c150298-aa8c-4adc-9d15-3e3331fdac7d.jpeg) Card payment|![ee63](https://user-images.githubusercontent.com/131332002/235998310-e09850ce-c983-4cb2-8a78-b49eec98bd39.jpeg) QR scanning|![ee64](https://user-images.githubusercontent.com/131332002/235998495-9c674fe1-5b45-4401-be64-02c6f5c25d29.jpeg) Phone pay
+7|Power source|![ee71](https://user-images.githubusercontent.com/131332002/236000505-1f6a729d-4bc9-4999-a885-74c170dca486.jpeg) Primary battery(DC)|![ee72](https://user-images.githubusercontent.com/131332002/236000673-e161075d-e3dd-438b-8872-92eec34a7faa.jpeg) Secondary battery(DC)|![ee73](https://user-images.githubusercontent.com/131332002/236000845-6dd17c48-2ccb-45ee-9035-6eeddb9065f4.jpeg) AC source|![ee74](https://user-images.githubusercontent.com/131332002/236000920-fb9e2464-4f77-44e7-b989-0a427dcb2b3d.jpeg) Solar panel
+
+
+
+
 
 
 
