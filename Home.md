@@ -67,19 +67,13 @@ Step 1:Prepare list of design functions
     Table 5:Identified functions
 Sl.No.|Functions|
 ------|---------|
-1|Select language for instruction.
-2|Instruct the user.
-3|Move the trolley.
-4|Stop the trolley.
-5|Pick the product.
-6|Place product infront of scanning system.
-7|Scan the product.
-8|Place product in trolley.
-9|Display the product name, quantity, price.
-10|Calculate total bill.
-11|Choose transaction mode.
-12|Scan QR code.
-13|Print the bill.
+1|Language selection
+2|Scan the product
+3|Display name,quantity and price of product
+4|Msg as scanning is completed to ensure the user
+5|Calculate total bill
+6|Scan QR code
+7|Display transaction completed
 
 ## PROBLEM DEFINATION VERSION 1.3:-
 Design a semi-automatic smart trolley having automatic billing system which will help to avoid long queue at billing counter. It should be portable and user-friendly. Machine should not exceed the volume of 5 cubic ft, It should be able to scan at least 4-5 units per minute(1 at a time), production cost should not more than 3500 Rs, it should work on DC source only. Machine should instuct the user according to their language, .Rescan the product to cancel it.
