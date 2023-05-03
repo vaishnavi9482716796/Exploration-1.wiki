@@ -20,7 +20,8 @@
 12 |Would you like to   have multi language instruction option?|Yes|Function
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
-      Table 2:Observations from a literature survey
+      
+    Table 2:Observations from a literature survey
 Sl.No.|Observations from surveys|Requirements|
 ------|-------------------------|------------|
 1.|Weight of trolley|It should be easy to move|
@@ -31,7 +32,8 @@ Sl.No.|Observations from surveys|Requirements|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 step 1:Prepare a list of design objectives
-      Table 3:Identified objectives
+      
+   Table 3:Identified objectives
 Sl.No.|Objectives|
 ------|----------|
 1.|Machine should be semi-automatic|
@@ -43,6 +45,7 @@ Sl.No.|Objectives|
 Design a semi-automatic smart trolley having automatic billing system which will help to avoid long queue at billing counter.It should be portable and user-friendly.
 ## 1.4 IDENTIFY CONSTRAINTS
 Step1:Prepare a list of design constraints
+    
      Table 4:Identified constraints
 Sl.No.|Constraints|
 ------|-----------|
@@ -60,7 +63,8 @@ Design a semi-automatic smart trolley having automatic billing system which will
 
 ## 1.5 ESTABLISH FUNCTIONS:-
 Step 1:Prepare list of design functions
-     Table 5:Identified functions
+    
+    Table 5:Identified functions
 Sl.No.|Functions|
 ------|---------|
 1|Select language for instruction.
