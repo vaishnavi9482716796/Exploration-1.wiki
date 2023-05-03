@@ -29,7 +29,7 @@ Sl.No.|Function|Mean 1|Mean2|Mean 3|Mean 4
 ------|--------|------|-----|------|------
 1|Storage|![ee1](https://user-images.githubusercontent.com/131332002/235981662-d4031baf-d63c-4793-b51c-970c55e3ed18.jpeg) Plastic|![ee12](https://user-images.githubusercontent.com/131332002/235981941-53b296ea-21e7-4e34-86db-b98429ff320e.jpeg)Metal|![ee13](https://user-images.githubusercontent.com/131332002/235982782-64f101d4-ac6d-4eb0-80e0-dfa1fd56c3f8.jpeg)Metal crate|![ee14](https://user-images.githubusercontent.com/131332002/235982932-841fe657-1a4e-4b03-9b67-d7e6d3625fe6.jpeg)Neted
 2|Movement of trolley|![ee21](https://user-images.githubusercontent.com/131332002/235985576-51bbdc05-f38c-4d27-9666-145fc1f45158.jpeg)Push the trolley|![ee22](https://user-images.githubusercontent.com/131332002/235985757-01fd0db1-7e2b-4cbf-b0b7-a67ad75a6ecf.jpeg)Remote control|![ee23](https://user-images.githubusercontent.com/131332002/235985854-ce288b3f-60e7-412e-9fe5-fe788ced3109.jpeg)Conveyor belt|![ee24](https://user-images.githubusercontent.com/131332002/235985983-19b12b87-491e-460d-9e0c-16c8c2362b54.jpeg) Gear drive or belt drive
-
+3|Placing or picking the element|
 
 
 
