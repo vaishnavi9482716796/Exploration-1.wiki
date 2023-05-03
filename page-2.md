@@ -19,3 +19,7 @@ Sl.No.|Functions|
 11|Choose transaction mode.
 12|Scan QR code.
 13|Print the bill.
+
+
+2.2 FUNCTION TREE
+![EXP1](https://user-images.githubusercontent.com/131332002/235966838-27391e03-f1a5-4ef6-8765-a7ca4ea5f2c3.jpeg)
